@@ -5,10 +5,10 @@ Every time OpenAI Codex, Claude Code and other AI coding tools reset their users
 <!-- summary -->
 | Tool | Resets | First | Latest |
 | --- | ---: | --- | --- |
-| Codex | 70 | 2025-09-17 | 2026-12-19 |
-| Claude Code | 15 | 2026-04-16 | 2026-11-09 |
+| Codex | 76 | 2025-09-17 | 2026-12-30 |
+| Claude Code | 16 | 2026-04-16 | 2026-12-21 |
 
-85 resets in all. Charts, patterns and every reset with its source: [quotatick.com/en/reports/resets](https://quotatick.com/en/reports/resets).
+92 resets in all. Charts, patterns and every reset with its source: [quotatick.com/en/reports/resets](https://quotatick.com/en/reports/resets).
 <!-- /summary -->
 
 ## Files

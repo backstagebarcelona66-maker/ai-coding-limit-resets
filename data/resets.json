@@ -27,12 +27,12 @@
       "slug": "codex",
       "name": "Codex",
       "vendor": "OpenAI",
-      "total": 70,
+      "total": 76,
       "first": "2025-09-17T04:02:00.000Z",
-      "last": "2026-12-19T22:21:11.938Z",
-      "last30d": 3,
-      "last90d": 19,
-      "medianGapHours90d": 54.25760833333334,
+      "last": "2026-12-30T01:37:03.827Z",
+      "last30d": 9,
+      "last90d": 25,
+      "medianGapHours90d": 48.08714375,
       "longestGap": {
         "days": 67.74236111111111,
         "from": "2025-12-25T08:01:00.000Z",
@@ -54,14 +54,14 @@
         6,
         13,
         3,
-        3
+        9
       ],
       "hourlyUtc": [
-        7,
-        3,
+        9,
+        5,
         5,
         6,
-        7,
+        8,
         4,
         2,
         3,
@@ -79,39 +79,39 @@
         3,
         4,
         3,
-        4,
+        5,
         6
       ],
       "gapBuckets": [
-        4,
-        26,
-        17,
-        15,
+        6,
+        29,
+        19,
+        14,
         7
       ],
-      "medianGapHours": 85.31666666666666,
+      "medianGapHours": 80.69777777777777,
       "weekdayPacific": [
-        5,
-        10,
-        12,
+        6,
+        11,
+        14,
         12,
         8,
-        10,
-        13
+        11,
+        14
       ],
-      "pacificAfternoon": 56,
+      "pacificAfternoon": 62,
       "somePlans": 4
     },
     {
       "slug": "claude-code",
       "name": "Claude Code",
       "vendor": "Anthropic",
-      "total": 15,
+      "total": 16,
       "first": "2026-04-16T20:02:00.000Z",
-      "last": "2026-11-09T18:00:00.000Z",
-      "last30d": 0,
-      "last90d": 1,
-      "medianGapHours90d": null,
+      "last": "2026-12-21T19:00:00.000Z",
+      "last30d": 1,
+      "last90d": 2,
+      "medianGapHours90d": 1009,
       "longestGap": {
         "days": 48.05277777777778,
         "from": "2026-09-22T16:44:00.000Z",
@@ -133,7 +133,7 @@
         3,
         0,
         1,
-        0
+        1
       ],
       "hourlyUtc": [
         1,
@@ -155,7 +155,7 @@
         1,
         2,
         4,
-        0,
+        1,
         2,
         2,
         0,
@@ -166,12 +166,12 @@
         0,
         5,
         3,
-        5
+        6
       ],
-      "medianGapHours": 192.48333333333335,
+      "medianGapHours": 196.21666666666667,
       "weekdayPacific": [
         0,
-        2,
+        3,
         3,
         2,
         4,
@@ -179,7 +179,7 @@
         0
       ],
       "pacificAfternoon": 8,
-      "somePlans": 3
+      "somePlans": 4
     },
     {
       "slug": "antigravity",
@@ -1134,6 +1134,13 @@
     },
     {
       "tool": "codex",
+      "at": "2026-12-02T04:44:12.784Z",
+      "kind": "full_reset",
+      "eventId": "ff015ce9-39ca-4b04-89ae-1c9e307d7d7c",
+      "sourceUrl": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    {
+      "tool": "codex",
       "at": "2026-12-03T07:47:17.115Z",
       "kind": "full_reset",
       "eventId": "3a87aab8-ed20-41fa-b396-bb922d05d727",
@@ -1152,6 +1159,48 @@
       "kind": "full_reset",
       "eventId": "dbf69c48-f754-434e-a11d-ecd444cfe476",
       "sourceUrl": "https://x.com/thsottiaux/status/2134413765903069224"
+    },
+    {
+      "tool": "claude-code",
+      "at": "2026-12-21T19:00:00.000Z",
+      "kind": "full_reset",
+      "eventId": "23a7dcc9-abb2-40b1-a875-dfba062f4d45",
+      "sourceUrl": "https://support.claude.com/en/articles/19096155"
+    },
+    {
+      "tool": "codex",
+      "at": "2026-12-25T22:49:48.464Z",
+      "kind": "full_reset",
+      "eventId": "772aef7d-7ef4-4854-8c44-86a07de85e11",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136595292728484104"
+    },
+    {
+      "tool": "codex",
+      "at": "2026-12-27T01:20:27.564Z",
+      "kind": "full_reset",
+      "eventId": "8cbe5107-c6d4-4005-a067-52b4cffb54d6",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136995593327456383"
+    },
+    {
+      "tool": "codex",
+      "at": "2026-12-28T00:04:56.940Z",
+      "kind": "full_reset",
+      "eventId": "50f7d7f1-6029-49c7-b557-06447aa85911",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753"
+    },
+    {
+      "tool": "codex",
+      "at": "2026-12-29T00:00:00.000Z",
+      "kind": "full_reset",
+      "eventId": "a7b502c3-f0a8-4e05-b317-adb19c81cddc",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999"
+    },
+    {
+      "tool": "codex",
+      "at": "2026-12-30T01:37:03.827Z",
+      "kind": "full_reset",
+      "eventId": "68a357c4-0037-4570-b350-c5d741046d79",
+      "sourceUrl": "https://x.com/thsottiaux/status/2138086935554113935"
     }
   ]
 }
